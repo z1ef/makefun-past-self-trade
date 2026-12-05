@@ -18,7 +18,7 @@ import { join } from "node:path";
 
 const LINE =
   "Hey, it's you from Friday: that BTC you just bought at $86,400 because " +
-  "the chart 'looked bottomed' is $51,400 by the weekend, so cancel the " +
+  "the chart 'looked bottomed' is $51,400 by the weekend — cancel the " +
   "order and go outside.";
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
